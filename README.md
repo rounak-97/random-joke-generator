@@ -42,7 +42,7 @@ npm run dev
 
 ## Live Demo
 
-Live URL: ""
+Live URL: "https://random-joke-generator-liart.vercel.app/"
 
 ---
 
