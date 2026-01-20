@@ -1,6 +1,6 @@
 # Random Joke Generator
 
-A simple and professional **React + Vite** application that fetches and displays random jokes using a public API. Built with clean structure and exam-/interview-safe UI practices.
+A simple and professional **React + Vite** application that fetches and displays random jokes using a public API.
 
 ---
 
