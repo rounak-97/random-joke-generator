@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, useRef } from "react";
 import {
   Card,
   CardContent,
@@ -17,6 +17,8 @@ const JokeCard = () => {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
 
+  const hasLoadedOnce = useRef(false);
+
   const loadJoke = async () => {
     try {
       setLoading(true);
@@ -33,6 +35,9 @@ const JokeCard = () => {
 
   // Fetch random joke on mount
   useEffect(() => {
+    if (hasLoadedOnce.current) return;
+
+    hasLoadedOnce.current = true;
     loadJoke();
   }, []);
 
@@ -95,9 +100,6 @@ const JokeCard = () => {
               "&:hover": {
                 boxShadow: "0 6px 18px rgba(0,0,0,0.15)",
                 transform: "translateY(-1px)",
-              },
-              "&:active": {
-                transform: "translateY(0)",
               },
             }}
           >
